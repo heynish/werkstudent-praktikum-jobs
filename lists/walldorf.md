@@ -1,6 +1,6 @@
 # Einstiegsjobs in Walldorf
 
-Early-career jobs in Walldorf. **2 offene Stellen**, aktualisiert 2026-12-11, neueste zuerst.
+Early-career jobs in Walldorf. **2 offene Stellen**, aktualisiert 2026-12-12, neueste zuerst.
 
 [Zur Übersicht](../README.md) · [Alle Städte und Typen](../README.md#-finden) · [Careerkit: Lebenslauf passend zur Stelle](https://careerkit.me/de?utm_source=github&utm_campaign=werkstudent-praktikum-jobs)
 
