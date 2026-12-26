@@ -1,13 +1,13 @@
 # Einstiegsjobs in Aachen
 
-Early-career jobs in Aachen. **3 offene Stellen**, aktualisiert 2026-12-25, neueste zuerst.
+Early-career jobs in Aachen. **3 offene Stellen**, aktualisiert 2026-12-26, neueste zuerst.
 
 [Zur Übersicht](../README.md) · [Alle Städte und Typen](../README.md#-finden) · [Careerkit: Lebenslauf passend zur Stelle](https://careerkit.me/de?utm_source=github&utm_campaign=werkstudent-praktikum-jobs)
 
 | Rolle | Unternehmen | Typ | Alter | |
 |---|---|---|---|---|
-| [Werkstudent (w/m/d) Energiedesign/Energiemanagement](https://jobs.smartrecruiters.com/DreesSommerSE/744000168710000) | **Drees & Sommer SE** | Werkstudent | 2d | [Bewerben](https://careerkit.me/api/apply?src=github-dach&company=drees-sommer-se&url=https%3A%2F%2Fjobs.smartrecruiters.com%2FDreesSommerSE%2F744000168710000) |
-| [Werkstudent (m/w/d) HKLS](https://jobs.smartrecruiters.com/ATParchitekteningenieure/744000162244631) | **ATP architekten ingenieure** | Werkstudent | 37d | [Bewerben](https://careerkit.me/api/apply?src=github-dach&company=atp-architekten-ingenieure&url=https%3A%2F%2Fjobs.smartrecruiters.com%2FATParchitekteningenieure%2F744000162244631) |
-| [Werkstudent (m/w/d) Architektur](https://jobs.smartrecruiters.com/ATParchitekteningenieure/744000159613647) | **ATP architekten ingenieure** | Werkstudent | 51d | [Bewerben](https://careerkit.me/api/apply?src=github-dach&company=atp-architekten-ingenieure&url=https%3A%2F%2Fjobs.smartrecruiters.com%2FATParchitekteningenieure%2F744000159613647) |
+| [Werkstudent (w/m/d) Energiedesign/Energiemanagement](https://jobs.smartrecruiters.com/DreesSommerSE/744000168710000) | **Drees & Sommer SE** | Werkstudent | 3d | [Bewerben](https://careerkit.me/api/apply?src=github-dach&company=drees-sommer-se&url=https%3A%2F%2Fjobs.smartrecruiters.com%2FDreesSommerSE%2F744000168710000) |
+| [Werkstudent (m/w/d) HKLS](https://jobs.smartrecruiters.com/ATParchitekteningenieure/744000162244631) | **ATP architekten ingenieure** | Werkstudent | 38d | [Bewerben](https://careerkit.me/api/apply?src=github-dach&company=atp-architekten-ingenieure&url=https%3A%2F%2Fjobs.smartrecruiters.com%2FATParchitekteningenieure%2F744000162244631) |
+| [Werkstudent (m/w/d) Architektur](https://jobs.smartrecruiters.com/ATParchitekteningenieure/744000159613647) | **ATP architekten ingenieure** | Werkstudent | 52d | [Bewerben](https://careerkit.me/api/apply?src=github-dach&company=atp-architekten-ingenieure&url=https%3A%2F%2Fjobs.smartrecruiters.com%2FATParchitekteningenieure%2F744000159613647) |
 
 <sub>Automatisch generiert aus öffentlichen Job-APIs der Unternehmen. Quelle: [heynish/werkstudent-praktikum-jobs](https://github.com/heynish/werkstudent-praktikum-jobs).</sub>
